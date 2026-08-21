@@ -1,17 +1,63 @@
-# Steal An Egg — Guide, Wiki & Tools
+# Steal An Egg Guide, Wiki, Codes & Tools
 
-An independent promotional gateway for [StealAnEgg.app](https://stealanegg.app/), a practical player resource for the Roblox game **Steal An Egg**.
+[![Steal An Egg game guide](https://stealanegg.app/images/steal-an-egg-official.jpg)](https://stealanegg.app/)
 
-## Find your next answer
+## Plan the steal. Protect the egg. Hatch smarter.
 
-- [Steal An Egg wiki and game research](https://stealanegg.app/wiki/)
-- [Beginner, biome and progression guides](https://stealanegg.app/guides/)
-- [Current Steal An Egg codes](https://stealanegg.app/codes/)
-- [Free calculators and personal trackers](https://stealanegg.app/tools/)
-- [Game and server status signals](https://stealanegg.app/status/)
+[StealAnEgg.app](https://stealanegg.app/) is an independent player resource for the Roblox game **Steal An Egg**. Choose what you need before your next run.
 
-**Plan the steal. Protect the egg. Hatch smarter.**
+## What are you looking for?
 
-This repository contains a code-free static GitHub Pages site: plain HTML and CSS, with no framework, database or build step.
+### 🌱 I just started playing
 
-StealAnEgg.app is an independent fan resource and is not affiliated with Roblox or the game’s developers.
+Follow a practical route through your first upgrades, eggs and speed milestones.
+
+**[Open the Steal An Egg beginner guide →](https://stealanegg.app/guides/beginner-guide/)**
+
+### 🥚 I need egg and pet information
+
+Research known eggs, pets, rarity context and observed income data—with uncertain values clearly labeled.
+
+**[Explore the Steal An Egg wiki →](https://stealanegg.app/wiki/)**
+
+### ⚡ I need more speed or a biome route
+
+Check area requirements and plan the next reachable progression step.
+
+**[See biome speed requirements →](https://stealanegg.app/guides/biome-speed-requirements/)**
+
+### 🎁 I am checking for working codes
+
+Visit the maintained codes page for the current status and redemption instructions.
+
+**[Check the latest Steal An Egg codes →](https://stealanegg.app/codes/)**
+
+### 🧮 I want calculators and trackers
+
+Estimate game pass payback, record income samples and keep a personal hatch log. No account required.
+
+**[Open all Steal An Egg tools →](https://stealanegg.app/tools/)**
+
+### 🔧 The game or server may be down
+
+Review current service signals and troubleshooting steps.
+
+**[Check Steal An Egg server status →](https://stealanegg.app/status/)**
+
+## Popular tools
+
+- [Game Pass Payback Calculator](https://stealanegg.app/tools/game-pass-payback-calculator/)
+- [Income Sample Recorder](https://stealanegg.app/tools/income-sample-recorder/)
+- [Hatch Log](https://stealanegg.app/tools/hatch-log/)
+
+## About this resource
+
+Game values can change after updates. StealAnEgg.app separates confirmed information, community reports and player observations so that an attractive table does not become false certainty. Corrections with screenshots, timestamps or repeatable tests are welcome.
+
+- [Browse every Steal An Egg guide](https://stealanegg.app/guides/)
+- [Submit a correction](https://stealanegg.app/contact/)
+- [Play the official game on Roblox](https://www.roblox.com/games/107778070777162/Steal-An-Egg)
+
+---
+
+StealAnEgg.app is an independent fan resource. It is not affiliated with Roblox or the game’s developers.
